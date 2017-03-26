@@ -54,6 +54,28 @@ Empty Value:
     }
 ```
 
+Piko Contract:
+
+```
+============================
+User
+============================
+Index | Description
+    0 | isAdmin (boolean) 
+    1 | accessLevel (byte)
+    2 | type (short) 
+    3 | currentBalance (integer) 
+    4 | totalPoint (long) 
+    5 | initial (char) 
+    6 | avgBalance (float) 
+    7 | avgPoint (double) 
+    8 | zipcode (fixed length=6) 
+    9 | address (termination=000a) 
+   10 | name (termination=0000) 
+============================
+Total Index : 11 bit -> 2 bytes
+```
+
 ## Test Length
 
 Data| Default Value | Empty Value
